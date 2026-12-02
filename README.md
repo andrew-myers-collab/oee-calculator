@@ -1,5 +1,7 @@
 # oee-calculator
 
+[![ci](https://github.com/andrew-myers-collab/oee-calculator/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/oee-calculator/actions/workflows/ci.yml)
+
 Overall equipment effectiveness (OEE) is often computed in spreadsheets with a different definition at each site, so two numbers called "OEE" cannot be compared. This tool reads machine state logs and production counts, computes availability, performance, quality, and OEE per machine and shift with one stated set of formulas, and prints a loss Pareto that shows where the lost time went. Python 3.12 or later, standard library only.
 
 ## Quick start
